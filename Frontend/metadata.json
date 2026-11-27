@@ -1,0 +1,6 @@
+{
+  "name": "Quickx India Classifieds",
+  "description": "Buy and sell used cars, mobile phones, furniture, motorcycles, bicycles, home appliances, consumer electronics, and properties across Bhubaneshwar and India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
